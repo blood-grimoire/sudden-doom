@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/hashgraph-online/awesome-blood/main/schema/blood-resource-v1.0.0.schema.json",
+  "specVersion": "1.0.0",
+  "name": "sudden-doom",
+  "version": "0.0.0",
+  "kind": "cli-tool",
+  "summary": "PROPOSED \u2014 The free proc: a pre-declared action that fires the instant its pattern flashes.",
+  "url": "https://github.com/blood-grimoire/sudden-doom",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blood-grimoire/sudden-doom"
+  },
+  "license": "MIT",
+  "platforms": [
+    "linux"
+  ],
+  "maturity": "experimental",
+  "topics": [
+    "blood",
+    "capability-jailed",
+    "agent-tools"
+  ],
+  "maintainers": [
+    {
+      "github": "terramike",
+      "name": "Blood Grimoire"
+    }
+  ],
+  "safety": {
+    "notes": [
+      "Blood is an early pre-alpha language. This entry is a laboratory artifact, not a security certification.",
+      "PROPOSED only. The spell is not built. No artifact exists to run."
+    ]
+  }
+}
